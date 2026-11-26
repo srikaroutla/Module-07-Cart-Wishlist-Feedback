@@ -1,0 +1,31 @@
+sku,product_name,category,subcategory,brand,description,price,mrp,currency,stock_quantity,rating,review_count,color,size,weight_grams,seller_name,warranty_months,return_days,delivery_days,is_active
+EC001,Everyday Laptop,Electronics,Laptops,NovaTech,15 inch laptop with 8GB RAM and 512GB SSD,42999,49999,INR,25,4.3,120,Silver,15 inch,1800,Demo Electronics,12,7,3,TRUE
+EC002,Wireless Mouse,Electronics,Accessories,NovaTech,Wireless optical mouse with USB receiver,599,899,INR,150,4.2,85,Black,Standard,90,Demo Electronics,12,7,2,TRUE
+EC003,Wireless Headphones,Electronics,Audio,SoundLeaf,Bluetooth over ear headphones with microphone,1999,2999,INR,60,4.4,210,Blue,Standard,250,Demo Electronics,12,7,3,TRUE
+EC004,Android Smartphone,Mobiles,Smartphones,OrbitMobile,6GB RAM smartphone with 128GB storage,14999,17999,INR,45,4.3,180,Black,6.5 inch,190,Demo Mobile Store,12,7,2,TRUE
+EC005,Phone Back Cover,Mobiles,Accessories,CaseNest,Protective cover for OrbitMobile smartphone,249,499,INR,200,4,45,Transparent,Model specific,35,Demo Mobile Store,0,7,2,TRUE
+EC006,USB C Charger,Mobiles,Chargers,VoltNest,20W USB C wall charger without cable,799,1199,INR,90,4.1,70,White,20W,100,Demo Mobile Store,6,7,3,TRUE
+EC007,Cotton T Shirt,Fashion,Mens Clothing,ThreadBay,Regular fit round neck cotton T shirt,499,799,INR,100,4.2,95,Navy,M,180,Demo Fashion Store,0,14,3,TRUE
+EC008,Printed Kurta,Fashion,Womens Clothing,ThreadBay,Printed cotton kurta with three quarter sleeves,899,1499,INR,55,4.4,110,Green,L,280,Demo Fashion Store,0,14,4,TRUE
+EC009,Kids Cotton Shirt,Fashion,Kids Clothing,LittleTrail,Button front cotton shirt for children,449,699,INR,70,4.1,40,Yellow,6-7 years,150,Demo Fashion Store,0,14,3,TRUE
+EC010,Running Shoes,Footwear,Sports Shoes,StrideNest,Lightweight lace up running shoes,1499,2499,INR,65,4.3,130,Grey,UK 8,650,Demo Footwear,0,14,3,TRUE
+EC011,Casual Sandals,Footwear,Sandals,StrideNest,Adjustable everyday sandals,699,999,INR,80,4,55,Brown,UK 7,450,Demo Footwear,0,14,4,TRUE
+EC012,Kids Sneakers,Footwear,Kids Shoes,LittleTrail,Hook and loop sneakers for children,799,1199,INR,40,4.2,35,Blue,UK 1,350,Demo Footwear,0,14,3,TRUE
+EC013,Stainless Steel Bottle,Home and Kitchen,Drinkware,HomeSprout,Reusable stainless steel water bottle,499,799,INR,120,4.4,160,Silver,1000 ml,300,Demo Home Store,0,7,2,TRUE
+EC014,Nonstick Frying Pan,Home and Kitchen,Cookware,HomeSprout,Nonstick frying pan with insulated handle,999,1499,INR,50,4.2,90,Black,24 cm,800,Demo Home Store,6,7,3,TRUE
+EC015,Cotton Bedsheet,Home and Kitchen,Bedding,CozyNest,Double bedsheet with two pillow covers,1199,1799,INR,45,4.3,75,Blue,Double,950,Demo Home Store,0,14,4,TRUE
+EC016,Rice Bag,Grocery,Grains,HarvestBay,Packaged rice for everyday cooking,699,799,INR,100,4.1,60,Not applicable,5 kg,5000,Demo Grocery,0,0,2,TRUE
+EC017,Tea Powder,Grocery,Beverages,HarvestBay,Packaged black tea powder,249,299,INR,150,4.2,80,Not applicable,250 g,250,Demo Grocery,0,0,2,TRUE
+EC018,Roasted Almonds,Grocery,Dry Fruits,HarvestBay,Unsalted roasted almonds,349,449,INR,75,4.4,100,Not applicable,200 g,200,Demo Grocery,0,0,3,TRUE
+EC019,Face Wash,Beauty and Personal Care,Skin Care,GlowMeadow,Daily cleansing face wash,199,299,INR,110,4.1,65,Not applicable,100 ml,120,Demo Beauty Store,0,0,3,TRUE
+EC020,Shampoo,Beauty and Personal Care,Hair Care,GlowMeadow,Everyday cleansing shampoo,299,399,INR,95,4.2,85,Not applicable,250 ml,280,Demo Beauty Store,0,0,2,TRUE
+EC021,Body Lotion,Beauty and Personal Care,Body Care,GlowMeadow,Moisturizing body lotion,349,499,INR,0,4.3,70,Not applicable,200 ml,230,Demo Beauty Store,0,0,3,TRUE
+EC022,Python Practice Book,Books,Programming,LearnBridge,Beginner exercises for learning Python,599,799,INR,60,4.5,140,Not applicable,Paperback,450,Demo Book Store,0,7,3,TRUE
+EC023,SQL Workbook,Books,Programming,LearnBridge,Practice queries and database exercises,449,599,INR,50,4.4,90,Not applicable,Paperback,350,Demo Book Store,0,7,3,TRUE
+EC024,Story Collection,Books,Fiction,PageMeadow,Collection of original short stories,299,399,INR,80,4.1,50,Not applicable,Paperback,250,Demo Book Store,0,7,4,TRUE
+EC025,Yoga Mat,Sports and Fitness,Yoga,ActiveTrail,Textured exercise mat with carry strap,799,1199,INR,65,4.3,105,Purple,6 mm,900,Demo Sports Store,0,7,3,TRUE
+EC026,Dumbbell Pair,Sports and Fitness,Strength Training,ActiveTrail,Pair of fixed weight dumbbells,1299,1799,INR,35,4.4,80,Black,2 x 3 kg,6000,Demo Sports Store,6,7,4,TRUE
+EC027,Football,Sports and Fitness,Team Sports,ActiveTrail,Training football for outdoor practice,599,899,INR,70,4.2,60,White,Size 5,430,Demo Sports Store,0,7,3,TRUE
+EC028,Building Blocks,Toys and Games,Construction Toys,PlayMeadow,Building block set for ages six and above,899,1299,INR,50,4.5,120,Multicolor,120 pieces,700,Demo Toy Store,0,7,3,TRUE
+EC029,Board Game,Toys and Games,Board Games,PlayMeadow,Family board game for two to four players,699,999,INR,40,4.3,75,Multicolor,Standard,600,Demo Toy Store,0,7,4,TRUE
+EC030,Remote Control Car,Toys and Games,Remote Control Toys,PlayMeadow,Rechargeable toy car with remote control,1499,2199,INR,0,4,55,Red,Medium,850,Demo Toy Store,3,7,4,FALSE
