@@ -30,7 +30,7 @@ Module 07 provides three shopper features for the AI-Based Product Recommendatio
 
    ```dotenv
    DB_HOST=localhost
-   DB_PORT=5432
+   DB_PORT=5433
    DB_NAME=product_recommendation
    DB_USER=your_postgres_user
    DB_PASSWORD=your_postgres_password
